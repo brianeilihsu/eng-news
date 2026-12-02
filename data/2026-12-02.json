@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "date_zh": "2026年12月2日（三）",
+  "topic": "科學・健康",
+  "slug": "nhs-ai-heart-attack-risk",
+  "title": "NHS Approves an AI Tool That Spots Hidden Heart Attack Risk",
+  "source": {
+    "outlet": "PA Media（The Irish News 轉載）",
+    "headline": "NHS approves AI tool that predicts heart attacks a decade in advance",
+    "author": "Jane Kirby",
+    "date": "2026-12-02",
+    "url": "https://www.irishnews.com/news/uk/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance-JEXVDUNJVJONFFST3DE3KN6MTI/"
+  },
+  "article": [
+    "An artificial intelligence tool that can estimate a person’s risk of a heart attack up to ten years in advance has been approved for use on the NHS. Called CaRi-Heart, it can now be used for every patient in England who sees a doctor with chest pain and is then sent for a cardiac CT scan. Its goal is to {1|pinpoint} people who are in real danger even when their scans look reassuring.",
+    "The software works by studying the fat that surrounds the coronary arteries. There it searches for hidden inflammation, which the researchers treat as a {2|telltale} sign of a future heart attack. This matters because a standard scan mainly checks whether the arteries are narrowed or blocked, and about 80% of scans show no significant narrowing. Yet experts know that around 3% of these patients will have a heart attack, develop heart failure or die from heart disease each year. For them, the danger is {3|lurking} where an ordinary scan cannot see it.",
+    "Instead of a simple yes or no, CaRi-Heart gives each patient a personal risk score, which doctors can use to offer statins, a higher dose or advice on diet and exercise. In an NHS England study of more than 1,600 people, roughly half were prescribed a statin for the first time or had their dose increased. Based on Oxford data, the team estimates that using the tool on England’s roughly 300,000 cardiac scans a year could prevent 5,760 heart attacks and 7,740 cardiac deaths. For Professor Charalambos Antoniades of the University of Oxford, the approval is the {4|culmination} of 15 years of work. He {5|spearheaded} the team that developed and tested the tool, and the British Heart Foundation helped fund the studies.",
+    "James Elwin, a 75-year-old from Oxford, felt sudden, crushing chest pains while rowing in May. He rowed back to his club, saw his GP and was sent to the John Radcliffe Hospital for a CT scan analysed by CaRi-Heart. The result was {6|ominous}: a 13.4% risk of a fatal cardiovascular event within ten years, which is classed as very high. Doctors {7|ramped up} his statin dose, and he now takes aspirin as well.",
+    "Elwin, who still has plans to travel and go mountain biking, hopes that medication and changes to his diet will help him {8|stave off} further trouble. Professor Bryan Williams of the British Heart Foundation said the technology could help doctors decide which patients need more intensive treatment and which may not need any change in their care at all."
+  ],
+  "article_zh": [
+    "一款能提前多達十年預估心臟病發作風險的人工智慧工具，已獲准在英國國民保健署（NHS）使用。這款名為 CaRi-Heart 的工具，現在可用於英格蘭所有因胸痛就醫、接著被轉去做心臟電腦斷層掃描的病人。它的目標是精準找出那些掃描結果看似正常、實際上卻有危險的人。",
+    "這套軟體的原理是分析包覆在冠狀動脈周圍的脂肪，從中找出隱藏的發炎反應；研究人員把這種發炎視為日後心臟病發作的明顯徵兆。這一點很重要，因為標準掃描主要檢查動脈是否變窄或阻塞，而約 80% 的掃描並未顯示明顯狹窄。但專家知道，這群病人中每年約有 3% 會心臟病發作、出現心臟衰竭或死於心臟疾病。對他們來說，危險就潛伏在一般掃描看不到的地方。",
+    "CaRi-Heart 不只給出「是」或「否」，而是替每位病人算出個人化的風險分數，醫師可以據此開立史他汀類降膽固醇藥、提高劑量，或給予飲食和運動建議。在 NHS 英格蘭一項超過 1,600 人參與的研究中，大約一半的人首次被開立史他汀或被調高劑量。根據牛津的資料，團隊估計若把這項工具用在英格蘭每年約 30 萬次心臟掃描上，可以減少 5,760 次心臟病發作和 7,740 例心臟相關死亡。對牛津大學的查拉蘭博斯・安東尼亞德斯教授來說，這次核准是 15 年努力的最終成果。他帶領團隊開發並測試這項工具，英國心臟基金會也出資協助相關研究。",
+    "來自牛津、75 歲的詹姆斯・艾爾溫五月在划船時突然感到胸口一陣壓迫般的劇痛。他划回俱樂部、去看了家庭醫師，隨後被轉到約翰・拉德克利夫醫院做心臟電腦斷層，並由 CaRi-Heart 分析。結果相當不妙：他在十年內發生致命心血管事件的風險為 13.4%，屬於「非常高」等級。醫師把他的史他汀劑量調高，他現在也開始服用阿斯匹靈。",
+    "仍計畫去旅行、騎登山車的艾爾溫，希望藥物和飲食調整能幫他避開更多問題。英國心臟基金會的布萊恩・威廉斯教授表示，這項技術能幫助醫師判斷哪些病人需要更積極的治療、哪些病人則可能完全不必改變原本的照護方式。"
+  ],
+  "summary_zh": "英國 NHS 核准 AI 工具 CaRi-Heart，可用於英格蘭所有因胸痛而做心臟電腦斷層的病人。它分析冠狀動脈周圍脂肪中的隱藏發炎，找出掃描看似正常、但每年約有 3% 會出事的高風險族群，並給出個人化風險分數。NHS 英格蘭的研究中約一半病人因此開始服用或加重史他汀；團隊估計每年可減少數千例心臟病發作與死亡。這項由牛津大學主導、英國心臟基金會資助的研究歷時 15 年。",
+  "words": [
+    {
+      "word": "pinpoint",
+      "kk": "[ˋpɪnˏpɔɪnt]",
+      "pos": "v.",
+      "zh": "精準找出、確切指出",
+      "def": "to find or identify something exactly",
+      "sentence": "Its goal is to pinpoint people who are in real danger…",
+      "collocations": [
+        "pinpoint the cause",
+        "pinpoint the location",
+        "hard to pinpoint"
+      ],
+      "example": "Scientists sharpen genetic maps to help pinpoint DNA changes…",
+      "example_src": "The Jackson Laboratory（jax.org，標題節錄）・2026-02-25",
+      "related": "adj. pinpoint 極精確的（pinpoint accuracy）≈ identify ／ locate ／ zero in on"
+    },
+    {
+      "word": "telltale",
+      "kk": "[ˋtɛlˏtel]",
+      "pos": "adj.",
+      "zh": "透露真相的、明顯的（徵兆）",
+      "def": "clearly showing that something exists or has happened",
+      "sentence": "…which the researchers treat as a telltale sign of a future heart attack.",
+      "collocations": [
+        "a telltale sign",
+        "telltale signs of",
+        "telltale symptoms"
+      ],
+      "example": "The telltale sign Russia's plague scare could be more serious",
+      "example_src": "SBS News（澳洲，標題）・2026-10-08",
+      "related": "≈ revealing ／ giveaway ／ warning sign"
+    },
+    {
+      "word": "lurk",
+      "kk": "[lɝk]",
+      "pos": "v.",
+      "zh": "潛伏、暗藏",
+      "def": "to exist without being seen, often as a hidden danger",
+      "sentence": "For them, the danger is lurking where an ordinary scan cannot see it.",
+      "collocations": [
+        "danger lurks",
+        "lurk beneath the surface",
+        "a lurking threat"
+      ],
+      "example": "The Hidden Million-Dollar Problem Lurking in Hospital Operations",
+      "example_src": "MedCity News（標題）・2026-05-27",
+      "related": "adj. lurking 潛在的；網路用語 lurker 潛水者 ≈ hide ／ lie hidden ／ lie in wait"
+    },
+    {
+      "word": "culmination",
+      "kk": "[ˏkʌlməˋneʃən]",
+      "pos": "n.",
+      "zh": "（長期努力的）最終成果、頂點",
+      "def": "the final result or highest point of a long process",
+      "sentence": "…the approval is the culmination of 15 years of work.",
+      "collocations": [
+        "the culmination of years of work",
+        "mark the culmination of",
+        "a fitting culmination"
+      ],
+      "example": "Today's milestone is the culmination of nearly three years of construction work.",
+      "example_src": "紐約州州長辦公室（governor.ny.gov）・2026-09-28",
+      "related": "v. culminate (in) 以…告終、達到頂點 ≈ climax ／ peak ／ high point"
+    },
+    {
+      "word": "spearhead",
+      "kk": "[ˋspɪrˏhɛd]",
+      "pos": "v.",
+      "zh": "帶頭、領導（計畫或行動）",
+      "def": "to lead an effort, project or campaign",
+      "sentence": "He spearheaded the team that developed and tested the tool…",
+      "collocations": [
+        "spearhead a campaign",
+        "spearhead efforts to",
+        "spearhead research"
+      ],
+      "example": "TIER IV spearheads Autoware 2.0 initiatives",
+      "example_src": "PR Newswire（新聞稿標題）・2026-11-02",
+      "related": "n. spearhead 先鋒、矛頭 ≈ lead ／ head ／ champion"
+    },
+    {
+      "word": "ominous",
+      "kk": "[ˋɑmənəs]",
+      "pos": "adj.",
+      "zh": "不祥的、凶兆的",
+      "def": "suggesting that something bad is going to happen",
+      "sentence": "The result was ominous: a 13.4% risk of a fatal cardiovascular event…",
+      "collocations": [
+        "an ominous sign",
+        "an ominous warning",
+        "ominous silence"
+      ],
+      "example": "Ex-Steelers QB Aaron Rodgers Has No Suitors In Ominous Sign For His NFL Career",
+      "example_src": "SteelerNation（標題）・2026-11-29",
+      "related": "adv. ominously ／ n. omen 預兆 ≈ threatening ／ foreboding ／ menacing"
+    },
+    {
+      "word": "ramp up",
+      "kk": "[ræmp ʌp]",
+      "pos": "phr. v.",
+      "zh": "增加、加大（劑量、力度）",
+      "def": "to increase the amount, speed or level of something",
+      "sentence": "Doctors ramped up his statin dose…",
+      "collocations": [
+        "ramp up production",
+        "ramp up efforts",
+        "ramp up the pressure"
+      ],
+      "example": "Flu season ramps up in the U.S. with its earliest start in years",
+      "example_src": "Bloomberg（The Spokesman-Review 轉載，標題）・2026-10-16",
+      "related": "n. ramp-up 加速期、增產期 ≈ step up ／ scale up ／ boost"
+    },
+    {
+      "word": "stave off",
+      "kk": "[stev ɔf]",
+      "pos": "phr. v.",
+      "zh": "避開、延緩（壞事發生）",
+      "def": "to stop something bad from happening, at least for a while",
+      "sentence": "…will help him stave off further trouble.",
+      "collocations": [
+        "stave off disease",
+        "stave off hunger",
+        "stave off defeat"
+      ],
+      "example": "Good Heart Health May Help Stave Off Dementia, Study Says",
+      "example_src": "HealthDay（標題）・2015-03-10",
+      "related": "過去式 staved off ≈ ward off ／ fend off ／ head off"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Engineers spent hours trying to ___ the source of the outage.",
+      "a": 1
+    },
+    {
+      "q": "Dark clouds and a sudden cold wind were ___ signs of a storm.",
+      "a": 2
+    },
+    {
+      "q": "Security experts warn that old bugs may still be ___ in the code.",
+      "a": 3,
+      "form": "lurking"
+    },
+    {
+      "q": "Winning the title was the ___ of a decade of hard training.",
+      "a": 4
+    },
+    {
+      "q": "She ___ the company's move into electric vehicles last year.",
+      "a": 5,
+      "form": "spearheaded"
+    },
+    {
+      "q": "The doctor's long silence felt ___ to the worried family.",
+      "a": 6
+    },
+    {
+      "q": "The factory plans to ___ production to meet holiday demand.",
+      "a": 7
+    },
+    {
+      "q": "He drank coffee all night to ___ sleep before the exam.",
+      "a": 8
+    }
+  ]
+}
