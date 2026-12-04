@@ -71,6 +71,19 @@ class RenderDayTest(unittest.TestCase):
         self.assertEqual(page.count('class="card"'), 8)
         self.assertNotRegex(page, r"__[A-Z_]+__")
 
+    def test_extras_section_only_when_present(self):
+        with open(os.path.join(ROOT, "tools", "day.template.html"), encoding="utf-8") as f:
+            template = f.read()
+        self.assertNotIn("補充", render_day(template, SAMPLE, "v1"))
+        d = copy.deepcopy(SAMPLE)
+        d["extras"] = [{"phrase": "grave consequences", "kind": "詞組", "zh": "嚴重的後果",
+                        "note": "grave adj. 嚴重的", "sentence": "It could have grave consequences."}]
+        page = render_day(template, d, "v1")
+        self.assertIn('class="card extra" id="x1"', page)
+        self.assertIn("<b>grave consequences</b>", page)
+        self.assertIn('<span class="no">03</span>小測驗', page)
+        self.assertNotRegex(page, r"__[A-Z_]+__")
+
     def test_does_not_mutate_input(self):
         snapshot = copy.deepcopy(SAMPLE)
         with open(os.path.join(ROOT, "tools", "day.template.html"), encoding="utf-8") as f:

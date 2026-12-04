@@ -80,6 +80,28 @@ def render_cards(d: dict) -> str:
     return "\n    ".join(_card(k, w) for k, w in enumerate(d["words"], 1))
 
 
+def _extra_card(k: int, x: dict) -> str:
+    phrase = esc(x["phrase"])
+    kk = f'<span class="r">{esc(x["kk"])}</span>' if x.get("kk") else ""
+    return f'''<div class="card extra" id="x{k}">
+      <div class="word"><span class="n">+</span><span class="w en">{phrase}</span>
+        <button class="say" title="發音" aria-label="播放發音" data-say="{phrase}">🔊</button>
+        {kk}<span class="pos">{esc(x["kind"])}</span><span class="m">{esc(x["zh"])}</span></div>
+      <div class="row"><span class="k">說明</span><span>{esc(x["note"])}</span></div>
+      <div class="row"><span class="k">文章句</span><span><span class="en">{mark(x["sentence"], x["phrase"])}</span><button class="say sm" aria-label="播放句子" data-say="{esc(x["sentence"])}">🔊</button></span></div>
+    </div>'''
+
+
+def render_extras(d: dict) -> str:
+    """Optional supplementary-phrase section; empty string when the lesson has none."""
+    extras = d.get("extras") or []
+    if not extras:
+        return ""
+    cards = "\n    ".join(_extra_card(k, x) for k, x in enumerate(extras, 1))
+    return (f'\n  <h2><span class="no">02</span>補充：片語與詞組</h2>\n  '
+            f'<div class="extras">\n    {cards}\n  </div>\n')
+
+
 def _quiz_options(words: List[dict]) -> str:
     # fixed pseudo-shuffle so option order doesn't give away the answer order
     order = sorted(range(1, len(words) + 1), key=lambda i: (i * 7 + 3) % 11)
@@ -107,6 +129,8 @@ def render_day(template: str, d: dict, version: str) -> str:
         "SUMMARY": esc(d["summary_zh"]),
         "SOURCE": render_source(d),
         "CARDS": render_cards(d),
+        "EXTRAS": render_extras(d),
+        "QUIZ_NO": "03" if d.get("extras") else "02",
         "QUIZ": render_quiz(d),
         "DATA": js_safe(d),
     })

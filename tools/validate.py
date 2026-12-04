@@ -22,6 +22,7 @@ MARKER_RE = re.compile(r"\{(\d+)\|([^{}|]+)\}")
 TOP_LEVEL_STRINGS = ("date", "date_zh", "topic", "slug", "title", "summary_zh")
 SOURCE_FIELDS = ("outlet", "headline", "author", "date", "url")
 WORD_STRINGS = ("word", "kk", "pos", "zh", "def", "sentence", "example", "example_src", "related")
+EXTRA_STRINGS = ("phrase", "kind", "zh", "note", "sentence")  # optional "extras": supplementary phrases
 
 
 def _is_text(value: Any) -> bool:
@@ -110,6 +111,24 @@ def _check_quiz_item(k: int, q: Any) -> List[str]:
     return errors
 
 
+def _check_extras(d: dict) -> List[str]:
+    """Optional list of supplementary phrases shown after the word cards; kk is optional."""
+    if "extras" not in d:
+        return []
+    extras = d["extras"]
+    if not isinstance(extras, list):
+        return ["extras: if present, must be a list"]
+    errors = []
+    for k, x in enumerate(extras, 1):
+        if not isinstance(x, dict):
+            errors.append(f"extras[{k}]: not an object")
+            continue
+        errors += _check_strings(x, EXTRA_STRINGS, f"extras[{k}].")
+        if "kk" in x and not _is_text(x["kk"]):
+            errors.append(f"extras[{k}].kk: if present, must be a non-empty string")
+    return errors
+
+
 def _check_list(d: dict, key: str, count: int, check_item: Callable[[int, Any], List[str]]) -> List[str]:
     items = d.get(key)
     if not isinstance(items, list) or len(items) != count:
@@ -138,7 +157,8 @@ def validate(data: Any, filename: str) -> List[str]:
             + _check_source(data)
             + _check_article(data)
             + _check_list(data, "words", WORD_COUNT, _check_word)
-            + _check_list(data, "quiz", QUIZ_COUNT, _check_quiz_item))
+            + _check_list(data, "quiz", QUIZ_COUNT, _check_quiz_item)
+            + _check_extras(data))
 
 
 def validate_file(path: str) -> List[str]:

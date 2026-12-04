@@ -35,6 +35,14 @@ class ValidateTest(unittest.TestCase):
     def test_real_sample_has_no_errors(self):
         self.assertEqual(validate(self.good, self.name), [])
 
+    def test_extras_are_optional_but_checked_when_present(self):
+        extra = {"phrase": "put it bluntly", "kind": "片語", "zh": "說得直白",
+                 "note": "bluntly adv. 直率地", "sentence": "He put it bluntly."}
+        self.assertEqual(validate(with_change(self.good, lambda d: d.__setitem__("extras", [extra])), self.name), [])
+        self.assert_error(with_change(self.good, lambda d: d.__setitem__("extras", {})), "extras: if present")
+        self.assert_error(with_change(self.good, lambda d: d.__setitem__("extras", [dict(extra, zh="")])),
+                          "extras[1].zh")
+
     def test_reports_missing_top_level_field(self):
         self.assert_error(with_change(self.good, lambda d: d.pop("summary_zh")), "summary_zh")
 

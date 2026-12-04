@@ -191,5 +191,36 @@
       "q": "Sudden price swings could ___ the country's fragile economy.",
       "a": 8
     }
+  ],
+  "extras": [
+    {
+      "phrase": "urge a rapid switch to",
+      "kind": "片語（標題）",
+      "zh": "敦促／呼籲迅速轉換到…",
+      "note": "urge v. 敦促、力勸（urge sb to do sth）；switch n. 轉換、改用（switch to… 改用…，也可當動詞）；rapid adj. 迅速的。",
+      "sentence": "Big Tech Urges a Rapid Switch to Post-Quantum Encryption"
+    },
+    {
+      "phrase": "put it bluntly",
+      "kind": "片語",
+      "zh": "說得很直白",
+      "note": "put it 表達、說法（例：to put it simply 簡單地說）；bluntly adv. 直率地、不拐彎抹角地（blunt adj. 直率的；也指「鈍的」）。",
+      "sentence": "One executive put it bluntly: “Do not ignore this.”"
+    },
+    {
+      "phrase": "grave consequences",
+      "kind": "詞組",
+      "zh": "嚴重的後果",
+      "note": "grave adj. 嚴重的、重大的（grave danger、grave concern 也很常見；當名詞是「墳墓」）；consequence n. 後果。",
+      "sentence": "…so a serious weakness could have grave consequences."
+    },
+    {
+      "phrase": "rattle",
+      "kk": "[ˋrætl̩]",
+      "kind": "v.",
+      "zh": "使驚慌、使坐立難安、使緊張不安",
+      "note": "文中 rattled 是過去式（過去分詞也是 rattled）；常見搭配：rattle investors／rattle markets、be rattled by…（被…弄得心慌）。",
+      "sentence": "The cascade of warnings still rattled investors."
+    }
   ]
 }
