@@ -213,6 +213,37 @@
       "zh": "遠高於",
       "note": "well 放在介系詞前加強語氣：well above / well below / well over，比 much 更常見於新聞數字比較。",
       "sentence": "The bridge cost about $114 million, well above the original estimate of $92 million…"
+    },
+    {
+      "phrase": "coyote",
+      "kk": "[kaɪˋot]",
+      "kind": "n.",
+      "zh": "郊狼（北美叢林狼）",
+      "note": "北美常見的野生犬科動物，體型比狼小，常出沒在城市邊緣；複數 coyotes。美式發音也常唸成 [ˋkaɪot]。",
+      "sentence": "…motion-sensor cameras had recorded coyotes on the bridge weeks before the ceremony."
+    },
+    {
+      "phrase": "cougar",
+      "kk": "[ˋkugɚ]",
+      "kind": "n.",
+      "zh": "美洲獅",
+      "note": "和 mountain lion、puma 指同一種動物，新聞常交替使用以避免重複；文中 cougars 為複數。",
+      "sentence": "…lived for years in Griffith Park, cut off from other cougars."
+    },
+    {
+      "phrase": "philanthropist",
+      "kk": "[fɪˋlænθrəpɪst]",
+      "kind": "n.",
+      "zh": "慈善家",
+      "note": "指捐出大量金錢做公益的人；philanthropy n. 慈善事業、philanthropic adj. 慈善的。文中 the late philanthropist：the late ＋人 = 已故的…。",
+      "sentence": "…including $25 million from the foundation of the late philanthropist Wallis Annenberg…"
+    },
+    {
+      "phrase": "Interstate 25",
+      "kind": "專有名詞",
+      "zh": "25 號州際公路",
+      "note": "Interstate（州際公路）是美國跨州的高速公路系統，常縮寫為 I-25；文中也出現 U.S. Highway 101（美國 101 號公路），屬於另一套國道編號系統。",
+      "sentence": "…has helped cut animal collisions on Interstate 25 by 91%."
     }
   ]
 }
