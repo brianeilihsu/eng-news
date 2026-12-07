@@ -220,6 +220,22 @@
       "zh": "未成年的、未達法定年齡的",
       "note": "指年齡低於法律規定，例如 underage drinking（未成年飲酒）；文中指未滿 16 歲的用戶。",
       "sentence": "She said underage users could circumvent age checks…"
+    },
+    {
+      "phrase": "comply",
+      "kk": "[kəmˋplaɪ]",
+      "kind": "v.",
+      "zh": "遵守、服從（法規、命令）",
+      "note": "不及物動詞，要接 with：comply with the law / rules / a request。名詞 compliance 遵守、合規（新聞和企業常說 compliance team 合規部門）；形容詞 compliant 合規的，反義 non-compliant。文中 failing to comply 指「沒有遵守（法律）」，後面省略了 with the law。",
+      "sentence": "…opened an investigation into whether Meta, Snapchat, TikTok and YouTube were failing to comply."
+    },
+    {
+      "phrase": "Parliament",
+      "kk": "[ˋpɑrləmənt]",
+      "kind": "n.",
+      "zh": "國會、議會",
+      "note": "英國、澳洲、加拿大等國的立法機關，指特定國家時常大寫、不加 the（Parliament passed the bill.）；議員是 member of parliament（MP）。美國的國會則叫 Congress。注意中間的 -ia- 不發音：唸 [ˋpɑrləmənt]。",
+      "sentence": "Parliament has since beefed up the law, doubling the maximum fine…"
     }
   ]
 }
