@@ -191,5 +191,62 @@
       "q": "The folding table in the hallway is just a ___ until the new desk arrives.",
       "a": 8
     }
+  ],
+  "extras": [
+    {
+      "phrase": "American Geophysical Union",
+      "kind": "專有名詞",
+      "zh": "美國地球物理聯合會（AGU）",
+      "note": "geophysical [͵dʒioˋfɪzɪkḷ]＝地球物理的（geo- 地球＋physical 物理的）；geophysics 地球物理學。AGU 是全球最大的地球與太空科學學會之一。",
+      "sentence": "…the American Geophysical Union, a large professional society for Earth and space scientists, stepped in…"
+    },
+    {
+      "phrase": "plentiful",
+      "kk": "[ˋplɛntɪfəl]",
+      "kind": "adj.",
+      "zh": "充足的、大量的",
+      "note": "＝abundant；名詞 plenty。常見 be plentiful（某物很充足），例：Jobs are plentiful.；反義 scarce。",
+      "sentence": "…stable or even growing where food is plentiful…"
+    },
+    {
+      "phrase": "walrus",
+      "kk": "[ˋwɔlrəs]",
+      "kind": "n.",
+      "zh": "海象",
+      "note": "有長牙的北極海洋哺乳類；單複數同形或 walruses。別和 seal（海豹）、sea lion（海獅）搞混。",
+      "sentence": "…has begun to forage for birds, walrus and reindeer."
+    },
+    {
+      "phrase": "reindeer",
+      "kk": "[ˋren͵dɪr]",
+      "kind": "n.",
+      "zh": "馴鹿",
+      "note": "單複數同形（a reindeer / ten reindeer）；聖誕老人拉雪橇的就是 reindeer。北美野生的同種動物叫 caribou。",
+      "sentence": "…has begun to forage for birds, walrus and reindeer."
+    },
+    {
+      "phrase": "grimmer",
+      "kk": "[ˋgrɪmɚ]",
+      "kind": "adj.",
+      "zh": "更嚴峻的、更令人憂心的",
+      "note": "grim 的比較級（grim-grimmer-grimmest）。新聞常用 a grim picture / grim news / grim reminder 形容情勢不樂觀。",
+      "sentence": "On land, the picture is grimmer."
+    },
+    {
+      "phrase": "Siberia",
+      "kk": "[saɪˋbɪrɪə]",
+      "kind": "專有名詞",
+      "zh": "西伯利亞",
+      "note": "俄羅斯烏拉山以東的廣大地區，以嚴寒和廣闊森林聞名；形容詞 Siberian（例：Siberian husky 哈士奇）。",
+      "sentence": "Record fires swept across Canada and Siberia this year…"
+    },
+    {
+      "phrase": "premature",
+      "kk": "[͵priməˋtjʊr]",
+      "kind": "adj.",
+      "zh": "過早的、提前的",
+      "note": "premature death 過早死亡（早於正常壽命）；premature baby 早產兒；也指「言之過早」：It's premature to say …；副詞 prematurely。",
+      "sentence": "…and their smoke causes premature deaths."
+    }
   ]
 }
