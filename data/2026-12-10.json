@@ -201,6 +201,14 @@
       "sentence": "…raised its benchmark interest rate by a quarter point…"
     },
     {
+      "phrase": "mortgage",
+      "kk": "[ˋmɔrgɪdʒ]",
+      "kind": "n.",
+      "zh": "房屋貸款、抵押貸款",
+      "note": "t 不發音。take out a mortgage 申請房貸；pay off a mortgage 還清房貸；mortgage rate 房貸利率。",
+      "sentence": "…push up costs for mortgages, car loans and business credit."
+    },
+    {
       "phrase": "unanimous",
       "kk": "[juˋnænəməs]",
       "kind": "adj.",
@@ -223,6 +231,14 @@
       "zh": "重新評估",
       "note": "re-（再）＋assess（評估）；名詞 reassessment。",
       "sentence": "…the committee would reassess in seven weeks."
+    },
+    {
+      "phrase": "stance",
+      "kk": "[stæns]",
+      "kind": "n.",
+      "zh": "立場、態度",
+      "note": "take a tough / firm stance on… 對……採取強硬立場；≈ position；新聞常說 policy stance（政策立場）。",
+      "sentence": "Behind the tougher stance is a worry that inflation…"
     }
   ]
 }
