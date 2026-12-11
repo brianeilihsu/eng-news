@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-11",
+  "date_zh": "2026年12月11日（五）",
+  "topic": "健康・醫療",
+  "slug": "early-measles-shot",
+  "title": "Pediatricians Urge an Early Measles Shot for Some Babies",
+  "source": {
+    "outlet": "NPR（WUSF 轉載）",
+    "headline": "As measles cases surge, pediatricians' group recommends infants get vaccinated early",
+    "author": "Maria Godoy",
+    "date": "2026-12-10",
+    "url": "https://www.wusf.org/2026-12-10/as-measles-cases-surge-pediatricians-group-recommends-infants-get-vaccinated-early"
+  },
+  "article": [
+    "The leading organization of American pediatricians is asking more parents to consider protecting their babies against measles earlier than usual. The American Academy of Pediatrics (AAP) has expanded its advice on an extra, early dose of the MMR vaccine, which guards against measles, mumps and rubella. The change reflects a {1|dire} situation: the United States has recorded about 7,000 measles cases so far this year, and the death {2|tally} has reached 17, including nine children.",
+    "Under the normal schedule, children receive their first MMR shot starting at age 1 and a second one between the ages of 4 and 6. Dr. Andrew Racine, the AAP's president, says these are not typical times, and that the sheer amount of measles now circulating is the reason for acting. Most states have reported cases this year, and several are dealing with large outbreaks that are still active.",
+    "Under the new guidance, babies as young as six months may be eligible for a {3|preemptive} dose in two situations. The first is when a family is traveling long distances within the U.S. by bus, train or plane. The second is when the baby lives in an area where the virus is spreading widely. Until now, this so-called \"zero dose\" was advised only for infants heading abroad or living in a place with an active outbreak.",
+    "There is an important {4|caveat}, however. The extra shot does not replace the routine schedule, so babies who receive it will still need the standard two doses later. Nor is it a {5|one-size-fits-all} rule. \"This is not a recommendation for everybody,\" Racine said. Children who are not at higher risk should simply follow the regular timetable. Parents are encouraged to talk with their pediatrician, who can consider the baby's age and whether the family expects to spend time somewhere with heavy measles activity, at home or overseas, before deciding to {6|inoculate} the child early.",
+    "Dr. Andrew Pavia, a pediatric infectious disease specialist at the University of Utah, said the guidance {7|underscores} how severe measles can be for children under the age of 1. Deaths have already occurred, he warned, and more complications are likely to follow. With the country now {8|in the thick of} the winter respiratory virus season, and with families gathering indoors for the holidays, pediatricians are bracing for even more cases."
+  ],
+  "article_zh": [
+    "美國最具代表性的小兒科醫師組織，正呼籲更多家長考慮讓寶寶比平常更早接種麻疹疫苗。美國兒科學會（AAP）擴大了對 MMR 疫苗「提前加打一劑」的建議；MMR 疫苗可預防麻疹、腮腺炎和德國麻疹。這項改變反映出情勢嚴峻：美國今年至今已累計約 7,000 例麻疹病例，死亡人數已達 17 人，其中包括 9 名兒童。",
+    "依照一般的接種時程，孩子從 1 歲開始打第一劑 MMR，4 到 6 歲之間再打第二劑。美國兒科學會會長安德魯・拉辛醫師表示，現在不是一般時期，而之所以採取行動，正是因為目前流行的麻疹數量實在太多。今年大多數州都通報了病例，還有好幾個州正面臨仍在延燒的大規模疫情。",
+    "根據新指引，在兩種情況下，最小 6 個月大的嬰兒就可能符合資格，提前接種一劑預防性疫苗。第一種是全家要在美國境內搭巴士、火車或飛機長途旅行；第二種是寶寶住在病毒大量傳播的地區。在此之前，這種所謂的「第零劑」只建議給要出國的嬰兒，或住在有疫情正在爆發地區的嬰兒。",
+    "不過，這裡有一個重要的但書。這一劑並不能取代常規時程，所以打過的寶寶之後仍需要接種標準的兩劑。這也不是一體適用的規定。拉辛說：「這不是給每個人的建議。」風險沒有比較高的孩子，照一般時程接種就好。學會鼓勵家長和小兒科醫師討論；醫師會考量寶寶的年齡，以及全家是否預計待在麻疹活動頻繁的地方（不論在國內或國外），再決定是否讓孩子提早接種。",
+    "猶他大學的小兒感染科專家安德魯・帕維亞醫師表示，這份指引凸顯出麻疹對 1 歲以下的孩子可能有多嚴重。他警告，已經有人因此死亡，接下來可能還會出現更多併發症。隨著全美正處於冬季呼吸道病毒季的高峰，加上家人在假期常聚在室內，小兒科醫師正準備迎接更多病例。"
+  ],
+  "summary_zh": "美國兒科學會（AAP）因麻疹疫情擴大，放寬 MMR 疫苗「第零劑」的建議：6 個月以上的嬰兒若要在美國境內搭巴士、火車或飛機長途旅行，或住在麻疹傳播嚴重的地區，就可提前加打一劑。美國今年已約 7,000 例麻疹、17 人死亡（含 9 名兒童）。學會強調這不是人人都要打，提前接種也不能取代常規的兩劑，家長應和小兒科醫師討論；冬季病毒季加上假期聚會，醫師預期病例還會增加。",
+  "words": [
+    {
+      "word": "dire",
+      "kk": "[daɪr]",
+      "pos": "adj.",
+      "zh": "嚴峻的、極其危急的",
+      "def": "extremely serious or bad",
+      "sentence": "The change reflects a dire situation…",
+      "collocations": [
+        "a dire warning",
+        "dire consequences",
+        "in dire need of / dire straits"
+      ],
+      "example": "Scientists have a dire new warning about the state of the planet",
+      "example_src": "Grist（Woodwell Climate 轉載，標題）・2025-10-31",
+      "related": "比較級 direr／direst（較少用）；≈ grave ／ desperate ／ critical"
+    },
+    {
+      "word": "tally",
+      "kk": "[ˋtælɪ]",
+      "pos": "n.",
+      "zh": "累計數字、總數",
+      "def": "a running total or count of something",
+      "sentence": "…and the death tally has reached 17, including nine children.",
+      "collocations": [
+        "death / vote / medal tally",
+        "keep a tally of",
+        "the final tally"
+      ],
+      "example": "Proposed measles death standard could reshape national tally as Pa. cases reach 1,820",
+      "example_src": "FOX56（標題）・2026-12-07",
+      "related": "複數 tallies；也可當動詞 tally (up)＝計算總數、tally with＝與……相符；≈ count ／ total"
+    },
+    {
+      "word": "preemptive",
+      "kk": "[priˋɛmptɪv]",
+      "pos": "adj.",
+      "zh": "預防性的、先發制人的",
+      "def": "done before something bad happens, in order to prevent it",
+      "sentence": "…babies as young as six months may be eligible for a preemptive dose in two situations.",
+      "collocations": [
+        "a preemptive measure / step",
+        "preemptive evacuations",
+        "a preemptive strike"
+      ],
+      "example": "Rains force preemptive evacuations",
+      "example_src": "Philippine Daily Inquirer（標題）・2015-07-09",
+      "related": "也拼作 pre-emptive；副詞 preemptively；動詞 preempt；≈ preventive ／ precautionary"
+    },
+    {
+      "word": "caveat",
+      "kk": "[ˋkævɪ͵æt]",
+      "pos": "n.",
+      "zh": "但書、附帶說明、需要注意的限制",
+      "def": "a warning or condition that limits what has just been said",
+      "sentence": "There is an important caveat, however.",
+      "collocations": [
+        "an important / major caveat",
+        "with one caveat",
+        "add / issue a caveat"
+      ],
+      "example": "The filing comes with a caveat.",
+      "example_src": "GuruFocus・2026-12-10",
+      "related": "≈ proviso ／ qualification ／ condition；源自拉丁文「讓他小心」，caveat emptor＝買者自負"
+    },
+    {
+      "word": "one-size-fits-all",
+      "kk": "[ˋwʌn͵saɪzfɪtsˋɔl]",
+      "pos": "adj.",
+      "zh": "一體適用的、不分對象的",
+      "def": "meant to suit everyone, without considering individual differences",
+      "sentence": "Nor is it a one-size-fits-all rule.",
+      "collocations": [
+        "a one-size-fits-all approach / solution",
+        "one-size-fits-all policy",
+        "there is no one-size-fits-all answer"
+      ],
+      "example": "Small businesses losing talent with 'one-size-fits-all' benefits",
+      "example_src": "HR Executive（標題）・2026-07-21",
+      "related": "放在名詞前要加連字號；反義 tailored ／ customized ／ personalized；片語 one size doesn't fit all"
+    },
+    {
+      "word": "inoculate",
+      "kk": "[ɪnˋɑkjə͵let]",
+      "pos": "v.",
+      "zh": "給……接種（疫苗）",
+      "def": "to give someone a vaccine to protect them from a disease",
+      "sentence": "…before deciding to inoculate the child early.",
+      "collocations": [
+        "inoculate sb against a disease",
+        "inoculate children / livestock",
+        "be inoculated with a vaccine"
+      ],
+      "example": "Can you inoculate people against misinformation before they even see it?",
+      "example_src": "Nieman Lab（標題）・2022-08-25",
+      "related": "名詞 inoculation；≈ vaccinate ／ immunize；也可比喻「讓人對……有抵抗力」"
+    },
+    {
+      "word": "underscore",
+      "kk": "[͵ʌndɚˋskor]",
+      "pos": "v.",
+      "zh": "凸顯、強調",
+      "def": "to show clearly that something is important or true",
+      "sentence": "…said the guidance underscores how severe measles can be for children under the age of 1.",
+      "collocations": [
+        "underscore the need for",
+        "underscore the importance of",
+        "underscore the risk"
+      ],
+      "example": "New Coronavirus Variant \"Perijove\" Underscores Need For Preparedness, Not Panic",
+      "example_src": "The Friday Times（標題）・2026-12-09",
+      "related": "underscore-underscored-underscored ≈ highlight ／ emphasize ／ underline；名詞 underscore 也指底線符號 _"
+    },
+    {
+      "word": "in the thick of",
+      "kk": "[ɪn ðə θɪk ʌv]",
+      "pos": "idiom",
+      "zh": "正處於……最忙碌／激烈的時候",
+      "def": "in the busiest, most intense or most active part of something",
+      "sentence": "With the country now in the thick of the winter respiratory virus season…",
+      "collocations": [
+        "in the thick of the season",
+        "in the thick of the action / fight",
+        "right in the thick of it"
+      ],
+      "example": "In the thick of the holiday season",
+      "example_src": "Parkersburg News and Sentinel（專欄標題）・2023-11-25",
+      "related": "≈ in the middle of ／ at the height of；thick 在此為名詞，指「最密集的部分」"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Aid groups warn that thousands of families face ___ shortages of food and water.",
+      "a": 1
+    },
+    {
+      "q": "By midnight, the final vote ___ showed a narrow win for the mayor.",
+      "a": 2
+    },
+    {
+      "q": "The city cut power to some neighborhoods as a ___ step before the storm arrived.",
+      "a": 3
+    },
+    {
+      "q": "The deal looks great on paper, but there is one ___: the discount ends in March.",
+      "a": 4
+    },
+    {
+      "q": "Good teachers know there is no ___ approach to helping struggling students.",
+      "a": 5
+    },
+    {
+      "q": "Vets ___ the puppies against several common diseases last week.",
+      "a": 6,
+      "form": "inoculated"
+    },
+    {
+      "q": "The data breach ___ the need for stronger passwords at every company.",
+      "a": 7,
+      "form": "underscores"
+    },
+    {
+      "q": "Retailers are ___ the busiest shopping week of the year.",
+      "a": 8,
+      "form": "in the thick of"
+    }
+  ],
+  "extras": [
+    {
+      "phrase": "pediatrician",
+      "kk": "[͵pidɪəˋtrɪʃən]",
+      "kind": "n.",
+      "zh": "小兒科醫師",
+      "note": "形容詞 pediatric（小兒科的）；英式拼法 paediatrician。American Academy of Pediatrics＝美國兒科學會。",
+      "sentence": "…talk with their pediatrician…"
+    },
+    {
+      "phrase": "mumps / rubella",
+      "kind": "n.",
+      "zh": "腮腺炎／德國麻疹",
+      "note": "mumps [mʌmps] 形式像複數但當單數用；rubella [ruˋbɛlə]＝German measles。MMR＝measles, mumps, rubella 三合一疫苗。",
+      "sentence": "…which guards against measles, mumps and rubella."
+    },
+    {
+      "phrase": "eligible",
+      "kk": "[ˋɛlɪdʒəb!]",
+      "kind": "adj.",
+      "zh": "符合資格的",
+      "note": "be eligible for + 名詞／be eligible to + 動詞；名詞 eligibility。",
+      "sentence": "…may be eligible for a preemptive dose…"
+    },
+    {
+      "phrase": "infectious disease specialist",
+      "kind": "片語",
+      "zh": "感染科專家",
+      "note": "infectious [ɪnˋfɛkʃəs]＝傳染性的；新聞訪問醫師時常用這個頭銜。",
+      "sentence": "…a pediatric infectious disease specialist at the University of Utah…"
+    },
+    {
+      "phrase": "respiratory",
+      "kk": "[rɪˋspaɪrə͵torɪ]",
+      "kind": "adj.",
+      "zh": "呼吸的、呼吸道的",
+      "note": "respiratory virus 呼吸道病毒；respiratory infection 呼吸道感染；動詞 respire＝呼吸。",
+      "sentence": "…the winter respiratory virus season…"
+    }
+  ]
+}
